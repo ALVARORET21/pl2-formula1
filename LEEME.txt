@@ -1,0 +1,2 @@
+Aqui van los 5 archivos .html que genera el script PL2_F1.R al ejecutarlo (figura3_interactiva.html ... figura7_interactiva.html).
+Copialos desde la carpeta de tu proyecto de RStudio antes de subir el repositorio a GitHub.
